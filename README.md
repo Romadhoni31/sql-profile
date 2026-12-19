@@ -1,4 +1,4 @@
-# sql-profile
+# sql-profile Profiler Database Lokal Cepat
 
 CLI ringan berbasis Python standard library + SQLite read-only untuk profiling skema/kolom, export metrik per kolom (CSV/JSONL), dan perbandingan snapshot dengan hook notifikasi gagal di Termux.
 
