@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+tests/*.db
+reports/*.json
+reports/*.md
+reports/*.csv
+reports/*.jsonl
+reports/*.log
+snapshots/*.json
+!reports/.gitkeep
+!snapshots/.gitkeep
